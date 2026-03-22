@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Page Remove="Resources\Styles\Buttons.xaml" />
+    <Page Remove="Resources\Styles\Cards.xaml" />
+    <Page Remove="Resources\Styles\Colors.xaml" />
+    <Page Remove="Resources\Styles\Transitions.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.66" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.2" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.2" />
+    <PackageReference Include="System.Data.SQLite" Version="2.0.2" />
+    <PackageReference Include="System.Data.SQLite.Core" Version="1.0.119" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\UnoGame.Core\UnoGame.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Resources\Styles\Buttons.xaml" />
+    <Resource Include="Resources\Styles\Cards.xaml" />
+    <Resource Include="Resources\Styles\Colors.xaml" />
+    <Resource Include="Resources\Styles\Transitions.xaml" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,101 @@
+<UserControl x:Class="UnoGame.Desktop.Views.HowToPlayView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Background="#020617">
+        <ScrollViewer HorizontalAlignment="Center" VerticalScrollBarVisibility="Auto" MaxWidth="700">
+            <StackPanel Margin="40">
+                <TextBlock Text="How to Play UNO" FontSize="36" Foreground="White"
+                   HorizontalAlignment="Center" Margin="0,0,0,32"/>
+
+                <Border Background="#111827" CornerRadius="16" Padding="24" Margin="0,0,0,16">
+                    <StackPanel>
+                        <TextBlock Text="Objective" FontSize="20" FontWeight="Bold" Foreground="White" Margin="0,0,0,12"/>
+                        <TextBlock Text="Be the first player to get rid of all your cards." 
+                       Foreground="#9ca3af" FontSize="14" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Background="#111827" CornerRadius="16" Padding="24" Margin="0,0,0,16">
+                    <StackPanel>
+                        <TextBlock Text="Gameplay" FontSize="20" FontWeight="Bold" Foreground="White" Margin="0,0,0,12"/>
+
+                        <BulletDecorator Margin="0,0,0,0">
+                            <BulletDecorator.Bullet>
+                                <Ellipse Height="5" Width="5" Fill="#9ca3af" />
+                            </BulletDecorator.Bullet>
+                            <TextBlock Foreground="#9ca3af" Margin="5,0,0,0" Text="Match the top card by color or number" />
+                        </BulletDecorator>
+
+                        <BulletDecorator Margin="0,0,0,0">
+                            <BulletDecorator.Bullet>
+                                <Ellipse Height="5" Width="5" Fill="#9ca3af" />
+                            </BulletDecorator.Bullet>
+                            <TextBlock Foreground="#9ca3af" Margin="5,0,0,0" Text="Play action cards for special effects" />
+                        </BulletDecorator>
+
+                        <BulletDecorator Margin="0,0,0,0">
+                            <BulletDecorator.Bullet>
+                                <Ellipse Height="5" Width="5" Fill="#9ca3af" />
+                            </BulletDecorator.Bullet>
+                            <TextBlock Foreground="#9ca3af" Margin="5,0,0,0" Text="Draw a card if you can't play" />
+                        </BulletDecorator>
+
+                        <BulletDecorator Margin="0,0,0,0">
+                            <BulletDecorator.Bullet>
+                                <Ellipse Height="5" Width="5" Fill="#9ca3af" />
+                            </BulletDecorator.Bullet>
+                            <TextBlock Foreground="#9ca3af" Margin="5,0,0,0" Text="Say UNO when you have one card left!" />
+                        </BulletDecorator>
+                    </StackPanel>
+                </Border>
+
+                <Border Background="#111827" CornerRadius="16" Padding="24" Margin="0,0,0,32">
+                    <StackPanel>
+                        <TextBlock Text="Action Cards" FontSize="20" FontWeight="Bold" Foreground="White" Margin="0,0,0,12"/>
+                        <BulletDecorator Margin="0,0,0,0">
+                            <BulletDecorator.Bullet>
+                                <Ellipse Height="5" Width="5" Fill="#9ca3af" />
+                            </BulletDecorator.Bullet>
+                            <TextBlock Foreground="#9ca3af" Margin="5,0,0,0" Text="Skip: Next player loses turn" />
+                        </BulletDecorator>
+
+
+                        <BulletDecorator Margin="0,0,0,0">
+                            <BulletDecorator.Bullet>
+                                <Ellipse Height="5" Width="5" Fill="#9ca3af" />
+                            </BulletDecorator.Bullet>
+                            <TextBlock Foreground="#9ca3af" Margin="5,0,0,0" Text="Reverse: Change direction" />
+                        </BulletDecorator>
+
+
+                        <BulletDecorator Margin="0,0,0,0">
+                            <BulletDecorator.Bullet>
+                                <Ellipse Height="5" Width="5" Fill="#9ca3af" />
+                            </BulletDecorator.Bullet>
+                            <TextBlock Foreground="#9ca3af" Margin="5,0,0,0" Text="Draw Two: Next player draws 2 cards" />
+                        </BulletDecorator>
+
+
+                        <BulletDecorator Margin="0,0,0,0">
+                            <BulletDecorator.Bullet>
+                                <Ellipse Height="5" Width="5" Fill="#9ca3af" />
+                            </BulletDecorator.Bullet>
+                            <TextBlock Foreground="#9ca3af" Margin="5,0,0,0" Text="Wild: Choose any color" />
+                        </BulletDecorator>
+
+
+                        <BulletDecorator Margin="0,0,0,0">
+                            <BulletDecorator.Bullet>
+                                <Ellipse Height="5" Width="5" Fill="#9ca3af" />
+                            </BulletDecorator.Bullet>
+                            <TextBlock Foreground="#9ca3af" Margin="5,0,0,0" Text="Wild Draw Four: Choose color + next player draws 4" />
+                        </BulletDecorator>
+                    </StackPanel>
+                </Border>
+
+                <Button Content="BACK" Command="{Binding BackCommand}"
+                Style="{StaticResource MenuButtonStyle}" Width="200"/>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

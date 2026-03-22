@@ -1,0 +1,46 @@
+﻿<UserControl x:Class="UnoGame.Desktop.Views.FinishedView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid Background="#020617">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="500">
+            <TextBlock Text="🏆" FontSize="72" HorizontalAlignment="Center" Margin="0,0,0,16"/>
+            <TextBlock Text="{Binding WinnerName, StringFormat='{}{0} Wins!'}" 
+                 FontSize="42" FontWeight="Bold" Foreground="White"
+                 HorizontalAlignment="Center" Margin="0,0,0,32">
+                <TextBlock.Effect>
+                    <DropShadowEffect Color="#facc15" BlurRadius="20" ShadowDepth="0"/>
+                </TextBlock.Effect>
+            </TextBlock>
+
+            <Border Background="#111827" CornerRadius="16" Padding="24" Margin="0,0,0,32">
+                <ItemsControl ItemsSource="{Binding Scores}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Background="#1f2937" CornerRadius="8" Padding="16" Margin="0,0,0,8">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="Auto"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="{Binding Name}" Foreground="White" FontSize="16" FontWeight="SemiBold"/>
+                                    <TextBlock Grid.Column="1" Foreground="#9ca3af" FontSize="14">
+                                        <TextBlock.Text>
+                                            <MultiBinding StringFormat="{}{0} cards">
+                                                <Binding Path="CardsLeft"/>
+                                            </MultiBinding>
+                                        </TextBlock.Text>
+                                    </TextBlock>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </Border>
+
+            <Button Content="PLAY AGAIN" Command="{Binding PlayAgainCommand}"
+              Style="{StaticResource MenuButtonStyle}" Margin="0,0,0,12"/>
+            <Button Content="MAIN MENU" Command="{Binding MainMenuCommand}"
+              Style="{StaticResource MenuButtonStyle}"/>
+        </StackPanel>
+    </Grid>
+</UserControl>
